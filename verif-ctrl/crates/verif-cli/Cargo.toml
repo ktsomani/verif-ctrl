@@ -1,0 +1,17 @@
+[package]
+name = "verif-cli"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+description = "verif-ctrl command line"
+
+[[bin]]
+name = "verif-ctrl"
+path = "src/main.rs"
+
+[dependencies]
+verif-core = { path = "../verif-core" }
+verif-sim = { path = "../verif-sim" }
+verif-report = { path = "../verif-report" }
+serde_json = "1"

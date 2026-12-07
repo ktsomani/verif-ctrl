@@ -1,0 +1,6876 @@
+{
+  "dataset": "SWE-bench/SWE-bench_Lite",
+  "split": "test",
+  "repos": [
+    "pallets/flask",
+    "psf/requests",
+    "mwaskom/seaborn",
+    "pylint-dev/pylint",
+    "pydata/xarray",
+    "astropy/astropy"
+  ],
+  "n_instances_requested": 30,
+  "n_instances_scored": 30,
+  "budget_usd": 0.24,
+  "max_steps": 8,
+  "tariff_usd": {
+    "ProbeStatic": 0.0005,
+    "ProbeTargetedTest": 0.002,
+    "ProbeFullSuite": 0.015,
+    "RepairFast": 0.01,
+    "RepairFrontier": 0.18,
+    "SubmitPatch": 0.0,
+    "AbortEscalate": 0.0
+  },
+  "repair": "RepairNoOp; no language-model call; tree unchanged",
+  "grade": "all FAIL_TO_PASS nodes passed inside the official eval_script pytest command; module exit code stored separately",
+  "model": "C:\\Users\\soman\\por\\verif-ctrl\\calibrated_model.json",
+  "oracle_gold_pass": 27,
+  "oracle_base_pass": 1,
+  "summary": [
+    {
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "n": 30,
+      "passed": 27,
+      "buggy_submit": 3,
+      "aborted": 0,
+      "pass_pct": 90.0,
+      "buggy_pct": 10.0,
+      "tariff_usd_total": 0.345,
+      "tariff_usd_per_pass": 0.0128,
+      "tariff_usd_per_episode": 0.0115,
+      "probe_s_per_episode": 0.03,
+      "suite_green_submits": 18
+    },
+    {
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "n": 30,
+      "passed": 27,
+      "buggy_submit": 0,
+      "aborted": 3,
+      "pass_pct": 90.0,
+      "buggy_pct": 0.0,
+      "tariff_usd_total": 0.687,
+      "tariff_usd_per_pass": 0.0254,
+      "tariff_usd_per_episode": 0.0229,
+      "probe_s_per_episode": 40.81,
+      "suite_green_submits": 18
+    },
+    {
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "n": 30,
+      "passed": 1,
+      "buggy_submit": 29,
+      "aborted": 0,
+      "pass_pct": 3.3,
+      "buggy_pct": 96.7,
+      "tariff_usd_total": 0.345,
+      "tariff_usd_per_pass": 0.345,
+      "tariff_usd_per_episode": 0.0115,
+      "probe_s_per_episode": 0.03,
+      "suite_green_submits": 0
+    },
+    {
+      "candidate": "base",
+      "policy": "static-cascade",
+      "n": 30,
+      "passed": 1,
+      "buggy_submit": 0,
+      "aborted": 29,
+      "pass_pct": 3.3,
+      "buggy_pct": 0.0,
+      "tariff_usd_total": 5.991,
+      "tariff_usd_per_pass": 5.991,
+      "tariff_usd_per_episode": 0.1997,
+      "probe_s_per_episode": 67.03,
+      "suite_green_submits": 0
+    }
+  ],
+  "oracle": [
+    {
+      "instance_id": "astropy__astropy-12907",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "astropy__astropy-14182",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "astropy__astropy-14365",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "astropy__astropy-14995",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "astropy__astropy-6938",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "astropy__astropy-7746",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-2848",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3010",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3190",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3407",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pallets__flask-4045",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": null,
+      "base_p2p": null,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pallets__flask-4992",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pallets__flask-5063",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "psf__requests-1963",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": false,
+      "base_p2p": false,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "psf__requests-2148",
+      "ok": true,
+      "gold_passes": false,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedFail",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "psf__requests-2317",
+      "ok": true,
+      "gold_passes": false,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": false,
+      "base_p2p": false,
+      "gold_targeted": "TargetedFail",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "psf__requests-2674",
+      "ok": true,
+      "gold_passes": false,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": false,
+      "base_p2p": false,
+      "gold_targeted": "TargetedFail",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "psf__requests-3362",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "psf__requests-863",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": true,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": false,
+      "base_p2p": false,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedPass",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pydata__xarray-3364",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pydata__xarray-4094",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pydata__xarray-4248",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pydata__xarray-4493",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pydata__xarray-5131",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-5859",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6506",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7080",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": false,
+      "base_p2p": false,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7114",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": false,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7228",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7993",
+      "ok": true,
+      "gold_passes": true,
+      "base_passes": false,
+      "gold_suite": true,
+      "base_suite": false,
+      "gold_p2p": true,
+      "base_p2p": true,
+      "gold_targeted": "TargetedPass",
+      "base_targeted": "TargetedFail",
+      "static_gold": "StaticPass",
+      "static_base": "StaticPass"
+    }
+  ],
+  "episodes": [
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0159,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 156.42,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0053
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0053
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0053
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 10.1099,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.862,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0053
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3682
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3682
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3682
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0147,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 45.56,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0049
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0049
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0049
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.5993,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.367,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0049
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.5944
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-12907",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0081,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 109.0,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0027
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0027
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0027
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 10.9215,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.55,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0027
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.6396
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.6396
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.6396
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0093,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 243.82,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.059,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 1.167,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.0559
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14182",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.015,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 83.3,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.005
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.005
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.005
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 8.9912,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.713,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.005
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9954
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9954
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9954
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0321,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 46.82,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0107
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0107
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0107
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.0662,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.233,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0107
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.0555
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14365",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0132,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 93.22,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 12.2948,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.287,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.0968
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.0968
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.0968
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0186,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 130.42,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0062
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0062
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0062
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 4.0998,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0062
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 4.0936
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-14995",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0432,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 72.06,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0144
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0144
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0144
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-6938",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 21.039,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.325,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0144
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 7.0082
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 7.0082
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 7.0082
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-6938",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0444,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 44.8,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0148
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0148
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0148
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-6938",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 6.4659,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.3,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0148
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 6.4511
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-6938",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.1146,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 48.8,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0382
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0382
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0382
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-7746",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 12.715,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.213,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0382
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.2256
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.2256
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.2256
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-7746",
+      "repo": "astropy/astropy",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.1464,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 222.12,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0488
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0488
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0488
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-7746",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.5353,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.4,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0488
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.4865
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "astropy__astropy-7746",
+      "repo": "astropy/astropy",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.1134,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 59.86,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0378
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0378
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0378
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-2848",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 117.1689,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.437,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0378
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 39.0437
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 39.0437
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 39.0437
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-2848",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0567,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 45.44,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0189
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0189
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0189
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-2848",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 34.833,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.4,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0189
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 34.8141
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-2848",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0237,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 185.68,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3010",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 16.2313,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.475,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.4078
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.4078
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.4078
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3010",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0222,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 57.14,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0074
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0074
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0074
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3010",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 2.9986,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.2,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0074
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9912
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3010",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0723,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 57.96,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0241
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0241
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0241
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3190",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 15.0538,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.062,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0241
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.0099
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.0099
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.0099
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3190",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0372,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 168.28,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0124
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0124
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0124
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3190",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 4.0858,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.4,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0124
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 4.0734
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3190",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0615,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 83.94,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0205
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0205
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0205
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3407",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 284.6644,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.412,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0205
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 94.8813
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 94.8813
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 94.8813
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3407",
+      "repo": "mwaskom/seaborn",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0426,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 44.34,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0142
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0142
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0142
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3407",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 56.5447,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0142
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 56.5305
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "mwaskom__seaborn-3407",
+      "repo": "mwaskom/seaborn",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0198,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 115.92,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 32.8032,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.138,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 10.9322
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 10.9322
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 10.9322
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0171,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 128.06,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0057
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0057
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0057
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 10.6617,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.867,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0057
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 10.656
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4045",
+      "repo": "pallets/flask",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.012,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 185.36,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 1.5877,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.462,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 0.5279
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 0.5279
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 0.5279
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0174,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 117.6,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0058
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0058
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0058
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 0.8325,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.367,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0058
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 0.8267
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-4992",
+      "repo": "pallets/flask",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0528,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 138.7,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0176
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0176
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0176
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 2.3066,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.412,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0176
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 0.763
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 0.763
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 0.763
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0714,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 122.14,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0238
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0238
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0238
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 0.8123,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.333,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0238
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 0.7885
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pallets__flask-5063",
+      "repo": "pallets/flask",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0192,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 48.32,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0064
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0064
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0064
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 183.652,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.4,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0064
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 61.2152
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 61.2152
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 61.2152
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0093,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 112.46,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 60.5762,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0031
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 60.5731
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-1963",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.012,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 56.94,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 219.3517,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.412,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 73.1159
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 73.1159
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 73.1159
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0249,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 43.72,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0083
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0083
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0083
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 219.6716,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.275,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0083
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 73.2211
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 73.2211
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 73.2211
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2148",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0189,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 144.7,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0063
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0063
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0063
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 401.8632,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 1.163,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0063
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 133.9523
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 133.9523
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 133.9523
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0198,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 54.44,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 399.1137,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.35,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0066
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 133.0357
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 133.0357
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 133.0357
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2317",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0066,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 63.56,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 235.6816,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.913,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 78.5598
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 78.5598
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 78.5598
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0078,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 149.38,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 239.7158,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.55,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 79.9044
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 79.9044
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 79.9044
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-2674",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0123,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 75.92,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0041
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0041
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0041
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 10.0283,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.325,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0041
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3414
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3414
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3414
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0102,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 44.8,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.071,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.0676
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-3362",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.012,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 167.42,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-863",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 70.1924,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.867,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.004
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 70.1884
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-863",
+      "repo": "psf/requests",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.03,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 167.14,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.01
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.01
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.01
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-863",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 71.9046,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.867,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.01
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 71.8946
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "psf__requests-863",
+      "repo": "psf/requests",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0138,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 49.7,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-3364",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 28.8433,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 47.925,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 9.6129
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 9.6129
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 9.6129
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-3364",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0132,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 44.82,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-3364",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 6.1895,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.2,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0044
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 6.1851
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-3364",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.087,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 53.72,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.029
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.029
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.029
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 69.0968,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 4.088,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.029
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 23.0226
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 23.0226
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 23.0226
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0297,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 52.24,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0099
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0099
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0099
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 16.9914,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.3,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0099
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 16.9815
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4094",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0243,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 60.96,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0081
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0081
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0081
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 14.043,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 2.9,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0081
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.6783
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.6783
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.6783
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0183,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 44.72,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.3968,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.3,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.3907
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4248",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0411,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 50.16,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0137
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0137
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0137
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4493",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 125.3561,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 4.0,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0137
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 41.7808
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 41.7808
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 41.7808
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4493",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0438,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 45.7,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0146
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0146
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0146
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4493",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 39.2761,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0146
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 39.2615
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-4493",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0183,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 70.86,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-5131",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 15.061,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 4.537,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0061
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.0183
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.0183
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 5.0183
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-5131",
+      "repo": "pydata/xarray",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0168,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 56.28,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0056
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0056
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0056
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-5131",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.8052,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.367,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0056
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.7996
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pydata__xarray-5131",
+      "repo": "pydata/xarray",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0237,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 54.44,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-5859",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 5.1022,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 3.575,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0079
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.6981
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.6981
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.6981
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-5859",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0102,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 51.54,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-5859",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 1.484,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.3,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0034
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 1.4806
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-5859",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0138,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 185.62,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-6506",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 8.9215,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 11.762,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0046
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9723
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9723
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 2.9723
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-6506",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0075,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 106.28,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0025
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0025
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0025
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-6506",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 1.9786,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.933,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0025
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 1.9761
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-6506",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0078,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 51.32,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7080",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 55.7372,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 3.6,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0026
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 18.5782
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 18.5782
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 18.5782
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7080",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0057,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 45.04,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0019
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0019
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0019
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7080",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 16.2582,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0019
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 16.2563
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7080",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0153,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 117.36,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0051
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0051
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0051
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7114",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 13.9338,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 9.363,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0051
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.6429
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.6429
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 4.6429
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7114",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0045,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 144.26,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0015
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0015
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0015
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7114",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 3.8432,
+      "issue_pass": true,
+      "suite_pass": false,
+      "mean_decision_us": 0.7,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0015
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 3.8417
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7114",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0072,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 47.78,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7228",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 4.0833,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.575,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3603
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3603
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3603
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7228",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0063,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 63.7,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0021
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0021
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0021
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7228",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 1.3442,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.6,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0021
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3421
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7228",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "buggy_submit",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0072,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 96.02,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7993",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "aborted",
+      "terminal": "AbortEscalate",
+      "tariff_usd": 0.2065,
+      "repair_tariff_usd": 0.2,
+      "probe_tariff_usd": 0.0065,
+      "probe_s": 3.9963,
+      "issue_pass": false,
+      "suite_pass": false,
+      "mean_decision_us": 0.688,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0024
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3313
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3313
+        },
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedFail",
+          "tariff_usd": 0.002,
+          "probe_s": 1.3313
+        },
+        {
+          "action": "RepairFrontier",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.18,
+          "probe_s": 0.0
+        },
+        {
+          "action": "AbortEscalate",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7993",
+      "repo": "pylint-dev/pylint",
+      "candidate": "base",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": false,
+      "static": "StaticPass",
+      "targeted": "TargetedFail",
+      "full": "FullFail"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0115,
+      "repair_tariff_usd": 0.01,
+      "probe_tariff_usd": 0.0015,
+      "probe_s": 0.0066,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 104.24,
+      "trace": [
+        {
+          "action": "RepairFast",
+          "obs": "RepairNoOp",
+          "tariff_usd": 0.01,
+          "probe_s": 0.0
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7993",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "verif-ctrl",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    },
+    {
+      "outcome": "passed",
+      "terminal": "SubmitPatch",
+      "tariff_usd": 0.0025,
+      "repair_tariff_usd": 0.0,
+      "probe_tariff_usd": 0.0025,
+      "probe_s": 1.1581,
+      "issue_pass": true,
+      "suite_pass": true,
+      "mean_decision_us": 0.267,
+      "trace": [
+        {
+          "action": "ProbeStatic",
+          "obs": "StaticPass",
+          "tariff_usd": 0.0005,
+          "probe_s": 0.0022
+        },
+        {
+          "action": "ProbeTargetedTest",
+          "obs": "TargetedPass",
+          "tariff_usd": 0.002,
+          "probe_s": 1.1559
+        },
+        {
+          "action": "SubmitPatch",
+          "obs": null,
+          "tariff_usd": 0.0
+        }
+      ],
+      "instance_id": "pylint-dev__pylint-7993",
+      "repo": "pylint-dev/pylint",
+      "candidate": "gold",
+      "policy": "static-cascade",
+      "scored": true,
+      "tests_pass": true,
+      "static": "StaticPass",
+      "targeted": "TargetedPass",
+      "full": "FullPass"
+    }
+  ]
+}
